@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulan Dhanujaya Portfolio</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        /* COVER PAGE */
+
+        .cover{
+            height:100vh;
+            background-image:url("download.jpg");
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            position:relative;
+        }
+
+        .cover::before{
+            content:"";
+            position:absolute;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.6);
+            top:0;
+            left:0;
+        }
+
+        .cover-content{
+            position:relative;
+            z-index:1;
+        }
+
+        .cover h1{
+            font-size:60px;
+            margin-bottom:15px;
+        }
+
+        .cover p{
+            font-size:24px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 25px;
+            background:#00aaff;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        .btn:hover{
+            background:#0088cc;
+        }
+
+        /* NAVIGATION */
+
+        nav{
+            background:#161b22;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+        }
+
+        nav a:hover{
+            color:#58a6ff;
+        }
+
+        /* CONTENT */
+
+        section{
+            background:white;
+            margin:25px;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            margin-bottom:15px;
+            color:#0d1117;
+        }
+
+        ul li{
+            margin:10px 0;
+        }
+
+        footer{
+            background:#0d1117;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- COVER PAGE -->
+
+<div class="cover">
+
+    <div class="cover-content">
+
+        <h1>DULAN DHANUJAYA</h1>
+
+        <p>ICT Student | Beginner Developer | Web Designer</p>
+
+        <a href="#about" class="btn">View Portfolio</a>
+
+    </div>
+
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am an ICT student interested in software development,
+        web design, and programming. I am currently learning
+        Java, C#, HTML, and CSS.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>Skills</h2>
+
+    <ul>
+        <li>HTML & CSS</li>
+        <li>Java Programming</li>
+        <li>C# Basics</li>
+        <li>Website Design</li>
+        <li>Communication Skills</li>
+    </ul>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <h3>Simple Calculator</h3>
+    <p>Created using Java programming language.</p>
+
+    <br>
+
+    <h3>Education Website</h3>
+    <p>Responsive educational homepage using HTML & CSS.</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: dananjayadulan23@gmail.com</p>
+
+    <p>Phone: 0783774363</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 DULAN DHANUJAYA | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
